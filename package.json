@@ -1,0 +1,23 @@
+{
+  "name": "example",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/animirzakhanyan89-coder/node-example.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/animirzakhanyan89-coder/node-example/issues"
+  },
+  "homepage": "https://github.com/animirzakhanyan89-coder/node-example#readme",
+  "description": "",
+  "dependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
